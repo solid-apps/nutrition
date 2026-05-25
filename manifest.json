@@ -1,0 +1,11 @@
+{
+  "name": "nutrition — your Solid pod",
+  "short_name": "nutrition",
+  "description": "A food diary on your pod — Open Food Facts search + barcode, calories & macros vs goals.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f1faf3",
+  "theme_color": "#2faa5e",
+  "icons": [ { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" } ]
+}
